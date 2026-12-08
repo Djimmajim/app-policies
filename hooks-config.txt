@@ -1,0 +1,1 @@
+- doc-check-before-commit: enabled
