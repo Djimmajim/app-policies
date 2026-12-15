@@ -10,6 +10,7 @@ Canonical policy hosting moved on `2026-12-15` to game subdomains under `qwazt.c
 | [Typer Trainer Privacy Policy](https://djimmajim.github.io/app-policies/typer-trainer/privacy-policy.html) | `https://typertrainer.qwazt.com/privacy-policy.html` | Child-directed AdMob, non-personalized ads (`npa=1`), G rating |
 | [Typer Trainer Terms of Service](https://djimmajim.github.io/app-policies/typer-trainer/terms-of-service.html) | `https://typertrainer.qwazt.com/terms-of-service.html` | EEA/UK Trader Terms of Service (`Kreateey AB`, Org.nr `559580-3411`) |
 | [Obstinatus Privacy Policy](https://djimmajim.github.io/app-policies/obstinatus/privacy-policy.html) | `https://obstinatus.qwazt.com/privacy-policy.html` | Offline and ad-free |
+| [Obstinatus Terms of Service](https://djimmajim.github.io/app-policies/obstinatus/terms-of-service.html) | `https://obstinatus.qwazt.com/terms-of-service.html` | EEA/UK Trader Terms of Service (`Kreateey AB`, Org.nr `559580-3411`) |
 
 ## Publication rules
 
