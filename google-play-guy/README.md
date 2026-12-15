@@ -6,9 +6,10 @@
 
 | Public page | Source | Disclosure |
 |---|---|---|
-| [Policy index](https://djimmajim.github.io/app-policies/) | [../index.html](../index.html) | Links to both policies |
-| [Typer Trainer](https://djimmajim.github.io/app-policies/typer-trainer/privacy-policy.html) | [../typer-trainer/privacy-policy.html](../typer-trainer/privacy-policy.html) | Child-directed AdMob, non-personalized ads (`npa=1`), G rating |
-| [Obstinatus](https://djimmajim.github.io/app-policies/obstinatus/privacy-policy.html) | [../obstinatus/privacy-policy.html](../obstinatus/privacy-policy.html) | Offline and ad-free |
+| [Policy index](https://djimmajim.github.io/app-policies/) | [../index.html](../index.html) | Links to privacy policies and Terms of Service (`Kreateey AB` / `Kresln`) |
+| [Typer Trainer Privacy Policy](https://djimmajim.github.io/app-policies/typer-trainer/privacy-policy.html) | [../typer-trainer/privacy-policy.html](../typer-trainer/privacy-policy.html) | Child-directed AdMob, non-personalized ads (`npa=1`), G rating |
+| [Typer Trainer Terms of Service](https://djimmajim.github.io/app-policies/typer-trainer/terms-of-service.html) | [../typer-trainer/terms-of-service.html](../typer-trainer/terms-of-service.html) | EEA/UK Trader Terms of Service (`Kreateey AB`, Org.nr `559580-3411`) |
+| [Obstinatus Privacy Policy](https://djimmajim.github.io/app-policies/obstinatus/privacy-policy.html) | [../obstinatus/privacy-policy.html](../obstinatus/privacy-policy.html) | Offline and ad-free |
 
 ## Publication rules
 
